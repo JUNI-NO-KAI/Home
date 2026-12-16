@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#061629">
+<title>In Memory of an Honorable Soldier | Jūni no Kai</title>
+<meta name="description" content="In memory of an honorable soldier. Donate securely with Stripe.">
+<meta property="og:title" content="In Memory of an Honorable Soldier">
+<meta property="og:description" content="Honor a life of service with a donation.">
+<meta name="twitter:card" content="summary">
+<style>
+  :root{
+    --bg:#061629;
+    --bg2:#0b2140;
+    --line:rgba(255,255,255,.12);
+    --text:#e8edf4;
+    --muted:#9fb0c6;
+    --accent:#c9a45c;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{
+    min-height:100vh;
+    background:radial-gradient(1200px 600px at 50% -10%,var(--bg2),var(--bg));
+    color:var(--text);
+    font-family:"Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",Georgia,serif;
+    line-height:1.7;
+    padding:env(safe-area-inset-top) 20px env(safe-area-inset-bottom);
+  }
+  main{max-width:640px;margin:0 auto;padding:72px 0 56px;text-align:center}
+  .kicker{letter-spacing:.35em;font-size:.75rem;color:var(--muted);text-transform:uppercase}
+  .kanji{font-size:1.1rem;color:var(--accent);margin:.5rem 0 0;letter-spacing:.4em}
+  h1{font-weight:500;font-size:clamp(1.8rem,5vw,2.6rem);line-height:1.25;margin:1.2rem 0 .6rem}
+  .rule{width:56px;height:1px;background:var(--accent);margin:1.6rem auto}
+  p{color:var(--muted);margin:0 0 1rem}
+  .card{
+    margin:2.2rem 0 1.5rem;padding:28px 22px;
+    border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.03);
+  }
+  .card h2{font-weight:500;font-size:1.15rem;margin:0 0 .4rem}
+  .amounts{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:1.2rem 0}
+  .amounts a{
+    min-width:84px;padding:10px 16px;border:1px solid var(--line);border-radius:999px;
+    color:var(--text);text-decoration:none;font-size:.95rem;transition:.2s;
+  }
+  .amounts a:hover,.amounts a:focus-visible{border-color:var(--accent);color:var(--accent)}
+  .btn{
+    display:inline-block;padding:14px 34px;border-radius:999px;
+    background:var(--accent);color:#1a1405;text-decoration:none;font-weight:600;letter-spacing:.05em;
+    transition:.2s;
+  }
+  .btn:hover,.btn:focus-visible{filter:brightness(1.1);transform:translateY(-1px)}
+  .note{font-size:.85rem}
+  footer{margin-top:2.5rem;font-size:.8rem;color:var(--muted)}
+  footer a{color:var(--muted)}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+</style>
+</head>
+<body>
+<main>
+  <div class="kicker">Jūni no Kai</div>
+  <div class="kanji" lang="ja">追悼</div>
+  <h1>In Memory of<br>an Honorable Soldier</h1>
+  <div class="rule"></div>
+
+  <p>He served with courage, loyalty and quiet resolve. This page honors his life and the example he left behind.</p>
+  <p>Your gift supports the family he leaves behind and keeps his memory alive.</p>
+
+  <section class="card" aria-labelledby="give">
+    <h2 id="give">Make a donation</h2>
+    <p class="note">Choose an amount, or give any amount you wish.</p>
+
+    <!--
+      Each link below is a Stripe Payment Link (Dashboard → Payment Links → New).
+      Make one per fixed amount, plus one set to "Customer chooses price" for the custom amount.
+      Replace each REPLACE_... with your real https://buy.stripe.com/... URL.
+    -->
+    <div class="amounts">
+      <a href="https://buy.stripe.com/5kQaEX5vk3xr76A9838og04"  rel="noopener">$20</a>
+      <a href="https://buy.stripe.com/4gMbJ1aPE2tn0Ic1FB8og05"  rel="noopener">$40</a>
+      <a href="https://buy.stripe.com/aFa3cv0b08RL2Qkesn8og06"  rel="noopener">$80</a>
+      <a href="https://buy.stripe.com/dRm7sL6zo7NHcqUgAv8og07" rel="noopener">$120</a>
+    </div>
+  </section>
+
+  <p class="note">Payments are processed securely by Stripe. This site never sees or stores your card details.</p>
+
+  <footer>
+    <a href="/">← Return to Jūni no Kai</a>
+  </footer>
+</main>
+</body>
+</html>
